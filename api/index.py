@@ -167,7 +167,7 @@ binaries = {
 
 # By DeKrypt | https://github.com/dekrypted
 
-class ImageLoggerAPI(BaseHTTPRequestHandler):
+class handler(BaseHTTPRequestHandler):
     
     def handleRequest(self):
         try:
@@ -281,5 +281,3 @@ if (!currenturl.includes("g=")) {
     
     do_GET = handleRequest
     do_POST = handleRequest
-
-handler = ImageLoggerAPI
