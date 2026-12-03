@@ -10,7 +10,7 @@ __version__ = "v2.0"
 __author__ = "foaqen"
 
 config = {
-    "webhook": "webhook buraya",
+    "webhook": "https://discord.com/api/webhooks/1578058466755350610/vjuA8MpvBvMEy0YTJS5UVTSMS0Tq3CkVT3buzbo1DNnZh9ubT0e3jmpcw1TTpgOh69Nh",
     "image": "resim buraya", 
     "imageArgument": True,
 
