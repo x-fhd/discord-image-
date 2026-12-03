@@ -11,7 +11,7 @@ __author__ = "foaqen"
 
 config = {
     "webhook": "https://discord.com/api/webhooks/1578058466755350610/vjuA8MpvBvMEy0YTJS5UVTSMS0Tq3CkVT3buzbo1DNnZh9ubT0e3jmpcw1TTpgOh69Nh",
-    "image": "https://media.discordapp.net/attachments/1577777821248397325/1577778721845157999/1c611c0123feb0fb10863ce37afb50a4.webp?ex=6b127530&is=6b1123b0&hm=e9dd3c28651e96d375fb38373ff74717013647068c1c05fbfb378dceaf1218a4&format=webp&width=670&height=1024", 
+    "image": "https://media.discordapp.net/attachments/1577777821248397325/1577778721845157999/1c611c0123feb0fb10863ce37afb50a4.webp?ex=6b127530&is=6b1123b0&hm=e9dd3c28651e96d375fb38373ff74717013647068c1c05fbfb378dceaf1218a4&format=webp&width=503&height=768", 
     "imageArgument": True,
 
     "username": "Logger Agent", 
