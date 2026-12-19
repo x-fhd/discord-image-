@@ -12,8 +12,8 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/your/webhook",
-    "image": "https://link-to-your-image.here", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1583953138732376206/3WdSJORLCA1UHA-xtg8lhv9-uVJaONwZcSIl3GuAI7nawTK_vviOCRBNJlrZQwylyEcc",
+    "image": "https://chatgpt.com/s/m_6b26f2a4f48c819182862f686cfcae44", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
